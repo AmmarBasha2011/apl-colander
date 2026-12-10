@@ -3,7 +3,7 @@
  "package": "colander",
  "version": "1.0.0",
  "title": "مكتبة colander للغة APL",
- "description": "مكتبة colander للغة APL. كلمات عربية للغة APL تلف حزمة colander.",
+ "description": "تسلسل البيانات وفق مخطط بأسماء عربية: الأنواع المنطقية والموضعية وأي نوع.",
  "entry": "colander_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
